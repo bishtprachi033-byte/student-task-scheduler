@@ -1,0 +1,10 @@
+# c++ build
+scheduler
+*.o
+scheduler_data.txt
+
+# editor/os
+.DS_Store
+.vscode/
+.idea/
+*.sw?
